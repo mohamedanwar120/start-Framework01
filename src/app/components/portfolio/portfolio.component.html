@@ -1,0 +1,35 @@
+<div class="portfolio">
+  <div class="container mt-5 pt-5">
+    <div class="head mt-4 text-center" style="color: #2c3e50">
+      <h1 class="fs-1 fw-bold text-uppercase">portfolio component</h1>
+      <div class="d-flex align-items-center justify-content-center">
+        <p class="line m-2"></p>
+        <i class="fa-solid fa-star"></i>
+        <p class="line m-2"></p>
+      </div>
+    </div>
+
+    <div class="row my-3">
+      @for (img of Images; track $index) {
+      <div class="col-md-6 col-lg-4  items">
+        <div class="image  position-relative " (click)="openImg(img)">
+          <div class="inner p-2">
+            <img class="w-100 rounded-3 " [src]="img" alt="img" />
+          </div>
+          <div class="icon rounded-3  ">
+            <i class="fa-solid fa-plus  "></i>
+          </div>
+        </div>
+      </div> 
+    }
+    </div>
+    <div class="leyar   position-fixed top-0 start-0 bottom-0 end-0 justify-content-center align-items-center"
+     [style.display]=" imglayer ? 'flex':'none' " [style.background-color]="'#0d6dfd80'" (click)="closeImg()">
+
+     <div class="leyar-item" (click)="$event.stopPropagation()">
+      <img [src]="selectImage" alt="">
+     </div>
+    </div>
+  </div>
+</div>
+

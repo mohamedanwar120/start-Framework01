@@ -1,0 +1,10 @@
+.form-control:focus{
+    box-shadow: none;
+    border-color: unset;
+    border: 0;
+}
+.line{
+  height: 4px;
+  width: 100px;
+  background-color: #2c3e50;
+}

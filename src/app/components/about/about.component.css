@@ -1,0 +1,14 @@
+.about{
+    background-color:#1abc9c;
+    margin-top: 80px;
+    padding-top: 100px;
+    height: 85vh;
+}
+.card{
+    background-color: #1abc9c;
+}
+.line{
+  height: 4px;
+  width: 100px;
+  background-color: #fff;
+}
